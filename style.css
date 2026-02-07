@@ -1,0 +1,14 @@
+
+
+ .hero-bg {
+     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+     background-size: cover;
+     background-position: center;
+ }
+
+ /* Dropdown gizlətmək üçün klass */
+ .dropdown-hidden {
+     display: none;
+ }
+
+ 
